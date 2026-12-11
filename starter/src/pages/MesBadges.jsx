@@ -6,10 +6,6 @@ import BadgeItem from "../components/BadgeItem";
 
 export default function MesBadges({user, badges, userBadges}) {
 
-    useEffect(() => {
-        document.title = "Mes badges - Ecoda";
-    }, []);
-
     const badgesUser = user ? userBadges : [];
 
     return (

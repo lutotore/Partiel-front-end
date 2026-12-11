@@ -10,10 +10,6 @@ export default function MesDefis({challenges, goals, defiDuJour, changerStatut})
     const [difficulte, setDifficulte] = useState('');
     const [objectif, setObjectif] = useState('');
 
-    useEffect(() => {
-        document.title = "Mes défis - Ecoda";
-    }, []);
-
     const defiDuJourDetail = challenges.find(d => d.id === defiDuJour?.challengeId);
 
     const defisFiltres = challenges

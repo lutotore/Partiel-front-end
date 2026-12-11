@@ -1,4 +1,3 @@
-import {useEffect} from "react";
 import ChallengeCard from "../components/ChallengeCard";
 import ProgressGauge from "../components/ProgressGauge";
 import ActivityFeed from "../components/ActivityFeed";
@@ -8,10 +7,6 @@ jauge de progression de l'objectif suivi, score total et série de jours, impact
 cumulé estimé, fil d'activité (5 dernières actions)*/
 
 export default function TableauDeBord({user, challenges, goals, defiDuJour, userGoal, score, serie, impact, actions, changerStatut}) {
-
-    useEffect(() => {
-        document.title = "Tableau de bord - Ecoda";
-    }, []);
 
     if (!user)
         return (
