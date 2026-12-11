@@ -1,0 +1,56 @@
+{
+  "users": [
+    { "id": 1, "email": "lea.martin@ecoda.io", "firstName": "Léa", "createdAt": "2026-07-28T09:00:00Z" },
+    { "id": 2, "email": "karim.benali@ecoda.io", "firstName": "Karim", "createdAt": "2026-06-15T09:00:00Z" }
+  ],
+  "ecologicalGoals": [
+    { "id": 1, "slug": "carbone", "label": "Réduire mon empreinte carbone", "description": "Diminuer l'impact carbone de mes déplacements et de ma consommation d'énergie au quotidien." },
+    { "id": 2, "slug": "alimentation", "label": "Manger plus durable", "description": "Adopter une alimentation plus locale, plus végétale et moins gaspilleuse." },
+    { "id": 3, "slug": "dechets", "label": "Limiter mes déchets", "description": "Réduire, trier et réemployer pour produire moins de déchets au quotidien." }
+  ],
+  "userGoals": [
+    { "id": 1, "userId": 1, "goalId": 1, "isActive": true, "progressPercent": 0, "startedAt": "2026-07-28T09:00:00Z" },
+    { "id": 2, "userId": 2, "goalId": 2, "isActive": true, "progressPercent": 65, "startedAt": "2026-06-15T09:00:00Z" }
+  ],
+  "challenges": [
+    { "id": 1, "goalId": 1, "title": "Se déplacer à pied, à vélo ou en transport en commun aujourd'hui", "difficulty": "facile", "points": 10, "description": "Privilégier un mode de déplacement doux ou collectif plutôt que la voiture individuelle." },
+    { "id": 2, "goalId": 1, "title": "Éteindre les appareils en veille avant de se coucher", "difficulty": "facile", "points": 10, "description": "Couper l'alimentation des appareils électroniques non utilisés pendant la nuit." },
+    { "id": 3, "goalId": 1, "title": "Faire un trajet en covoiturage", "difficulty": "moyen", "points": 20, "description": "Partager un trajet habituellement effectué seul en voiture." },
+    { "id": 4, "goalId": 1, "title": "Passer une journée sans prendre sa voiture", "difficulty": "ambitieux", "points": 35, "description": "Trouver une alternative à la voiture sur une journée complète." },
+    { "id": 5, "goalId": 2, "title": "Composer un repas 100 % végétarien", "difficulty": "facile", "points": 10, "description": "Préparer un repas sans viande ni poisson." },
+    { "id": 6, "goalId": 2, "title": "Acheter au moins un produit local ou de saison", "difficulty": "moyen", "points": 20, "description": "Privilégier un circuit court ou un produit de saison lors des courses." },
+    { "id": 7, "goalId": 2, "title": "Cuisiner un repas avec des restes plutôt que jeter", "difficulty": "moyen", "points": 20, "description": "Valoriser un reste de repas précédent plutôt que de le jeter." },
+    { "id": 8, "goalId": 2, "title": "Tenir une semaine avec un seul repas carné", "difficulty": "ambitieux", "points": 40, "description": "Limiter sa consommation de viande à un seul repas sur sept jours." },
+    { "id": 9, "goalId": 3, "title": "Refuser un emballage à usage unique proposé", "difficulty": "facile", "points": 10, "description": "Dire non à un emballage jetable proposé lors d'un achat." },
+    { "id": 10, "goalId": 3, "title": "Trier et déposer un lot de déchets recyclables", "difficulty": "facile", "points": 10, "description": "Trier ses déchets recyclables et les déposer au bon point de collecte." },
+    { "id": 11, "goalId": 3, "title": "Réparer ou donner une seconde vie à un objet plutôt que le jeter", "difficulty": "moyen", "points": 25, "description": "Réparer, réutiliser ou donner un objet plutôt que de le jeter." },
+    { "id": 12, "goalId": 3, "title": "Passer une semaine en « zéro déchet non recyclable »", "difficulty": "ambitieux", "points": 40, "description": "Éviter toute production de déchet non recyclable sur sept jours." }
+  ],
+  "challengeActions": [
+    { "id": 1, "userId": 2, "challengeId": 1, "actionDate": "2026-07-23", "status": "validated", "validatedAt": "2026-07-23T19:00:00Z" },
+    { "id": 2, "userId": 2, "challengeId": 2, "actionDate": "2026-07-24", "status": "validated", "validatedAt": "2026-07-24T19:00:00Z" },
+    { "id": 3, "userId": 2, "challengeId": 5, "actionDate": "2026-07-25", "status": "validated", "validatedAt": "2026-07-25T19:00:00Z" },
+    { "id": 4, "userId": 2, "challengeId": 3, "actionDate": "2026-07-26", "status": "validated", "validatedAt": "2026-07-26T19:00:00Z" },
+    { "id": 5, "userId": 2, "challengeId": 6, "actionDate": "2026-07-27", "status": "validated", "validatedAt": "2026-07-27T19:00:00Z" },
+    { "id": 6, "userId": 2, "challengeId": 4, "actionDate": "2026-07-28", "status": "validated", "validatedAt": "2026-07-28T19:00:00Z" },
+    { "id": 7, "userId": 2, "challengeId": 10, "actionDate": "2026-07-29", "status": "validated", "validatedAt": "2026-07-29T19:00:00Z" },
+    { "id": 8, "userId": 2, "challengeId": 9, "actionDate": "2026-07-30", "status": "proposed", "validatedAt": null },
+    { "id": 9, "userId": 1, "challengeId": 1, "actionDate": "2026-07-30", "status": "proposed", "validatedAt": null }
+  ],
+  "badges": [
+    { "id": 1, "code": "premier_pas", "label": "🌱 Premier pas", "conditionDescription": "Valider son tout premier défi" },
+    { "id": 2, "code": "streak_3", "label": "🔥 3 jours de suite", "conditionDescription": "Valider au moins un défi par jour, 3 jours consécutifs" },
+    { "id": 3, "code": "streak_7", "label": "🔥🔥 7 jours de suite", "conditionDescription": "Valider au moins un défi par jour, 7 jours consécutifs" },
+    { "id": 4, "code": "eco_mobilite", "label": "🚲 Éco-mobilité", "conditionDescription": "Valider 5 défis de la catégorie « Réduire mon empreinte carbone »" },
+    { "id": 5, "code": "assiette_responsable", "label": "🥦 Assiette responsable", "conditionDescription": "Valider 5 défis de la catégorie « Manger plus durable »" },
+    { "id": 6, "code": "zero_dechet", "label": "♻️ Zéro déchet", "conditionDescription": "Valider 5 défis de la catégorie « Limiter mes déchets »" },
+    { "id": 7, "code": "100_points", "label": "🏆 100 points", "conditionDescription": "Atteindre un cumul de 100 points" },
+    { "id": 8, "code": "objectif_atteint", "label": "🌍 Objectif atteint", "conditionDescription": "Atteindre 100 % de progression sur son objectif écologique en cours" }
+  ],
+  "userBadges": [
+    { "id": 1, "userId": 2, "badgeId": 1, "unlockedAt": "2026-07-23T19:00:00Z" },
+    { "id": 2, "userId": 2, "badgeId": 2, "unlockedAt": "2026-07-25T19:00:00Z" },
+    { "id": 3, "userId": 2, "badgeId": 3, "unlockedAt": "2026-07-29T19:00:00Z" },
+    { "id": 4, "userId": 2, "badgeId": 7, "unlockedAt": "2026-07-28T19:00:00Z" }
+  ]
+}

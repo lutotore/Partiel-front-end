@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; background: oklch(96% 0.025 120); }
+    ::selection { background: oklch(85% 0.19 130 / 0.6); }
+    a { color: oklch(20% 0 0); text-decoration: underline; text-decoration-thickness: 2px; }
+    a:hover { color: oklch(45% 0.19 25); }
+    a.navlink { text-decoration: none; }
+    @media print { section { break-inside: avoid; } nav { display: none; } }
+    @media (max-width: 860px) { nav.sidebar { display: none; } }
+  </style>
+</helmet>
+
+<div style="font-family:'Work Sans',sans-serif; color:oklch(15% 0 0); display:flex; max-width:1200px; margin:0 auto;">
+
+  <nav class="sidebar" style="width:220px; flex-shrink:0; position:sticky; top:0; align-self:flex-start; height:100vh; padding:48px 20px 40px 40px; display:flex; flex-direction:column; gap:24px; border-right:3px solid oklch(15% 0 0);">
+    <div style="display:flex; align-items:center; gap:9px;">
+      <svg width="24" height="24" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(15% 0 0)" stroke-width="9"/>
+        <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(72% 0.19 25)" stroke-width="9" stroke-linecap="round" stroke-dasharray="113 151" transform="rotate(-90 32 32)"/>
+      </svg>
+      <span style="font-family:'Archivo Black',sans-serif; font-size:18px; color:oklch(15% 0 0);">ecoda</span>
+    </div>
+    <div style="display:flex; flex-direction:column; gap:4px;">
+      <a class="navlink" href="#logo" style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(20% 0 0); padding:8px 10px; background:oklch(97% 0.02 120);">01 LOGO</a>
+      <a class="navlink" href="#colors" style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(20% 0 0); padding:8px 10px;">02 COULEURS</a>
+      <a class="navlink" href="#typo" style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(20% 0 0); padding:8px 10px;">03 TYPO</a>
+      <a class="navlink" href="#tone" style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(20% 0 0); padding:8px 10px;">04 TON</a>
+      <a class="navlink" href="#landing" style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(20% 0 0); padding:8px 10px;">05 LANDING</a>
+      <a class="navlink" href="#components" style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(20% 0 0); padding:8px 10px;">06 COMPOSANTS</a>
+      <a class="navlink" href="#usage" style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(20% 0 0); padding:8px 10px;">07 RÈGLES</a>
+    </div>
+    <div style="margin-top:auto; font-family:'Archivo Black',sans-serif; font-size:10px; color:oklch(45% 0 0); line-height:1.6;">CHARTE V2<br/>FUN EDITION</div>
+  </nav>
+
+  <main style="flex:1; min-width:0; padding:64px 40px 140px; max-width:940px;">
+
+  <!-- HEADER -->
+  <header style="display:flex; flex-direction:column; gap:24px; margin-bottom:96px;">
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px;">
+      <div style="display:flex; align-items:center; gap:12px; transform:rotate(-2deg);">
+        <svg width="34" height="34" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(15% 0 0)" stroke-width="9"/>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(72% 0.19 25)" stroke-width="9" stroke-linecap="round" stroke-dasharray="113 151" transform="rotate(-90 32 32)"/>
+        </svg>
+        <span style="font-family:'Archivo Black',sans-serif; font-size:24px; color:oklch(15% 0 0);">ecoda</span>
+      </div>
+      <div style="font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:0.14em; background:oklch(15% 0 0); color:oklch(97% 0.02 120); padding:6px 14px; transform:rotate(2deg);">Charte v2 — fun edition</div>
+    </div>
+    <h1 style="font-family:'Archivo Black',sans-serif; font-size:56px; line-height:1.05; letter-spacing:-0.01em; margin:0; color:oklch(15% 0 0);">
+      L'écologie qui donne <span style="background:oklch(85% 0.19 130); padding:0 10px; box-decoration-break:clone;">le sourire.</span>
+    </h1>
+    <p style="font-size:18px; line-height:1.6; color:oklch(25% 0 0); max-width:600px; margin:0; font-weight:500;">
+      Version alternative, plus punchy, de la charte Ecoda — même mission, énergie plus déclarée. Défis quotidiens,
+      couleurs franches, zéro culpabilité, beaucoup de high-five.
+    </p>
+  </header>
+
+  <!-- MISSION -->
+  <section style="margin-bottom:88px; padding:36px 36px; background:oklch(15% 0 0); border:3px solid oklch(15% 0 0); box-shadow:8px 8px 0 oklch(72% 0.19 25); transform:rotate(-1deg);">
+    <div style="font-size:13px; text-transform:uppercase; letter-spacing:0.12em; color:oklch(85% 0.19 130); margin-bottom:12px; font-weight:700;">La mission, sans blabla</div>
+    <p style="font-family:'Archivo Black',sans-serif; font-size:26px; line-height:1.35; color:oklch(97% 0.02 120); margin:0;">
+      Un grand objectif écolo, découpé en petites victoires du quotidien. On célèbre chaque pas. On ne juge jamais un pas manqué.
+    </p>
+  </section>
+
+  <!-- LOGO -->
+  <section id="logo" style="margin-bottom:88px;">
+    <h2 style="font-family:'Archivo Black',sans-serif; font-size:16px; text-transform:uppercase; letter-spacing:0.06em; color:oklch(15% 0 0); margin:0 0 24px;">01 — Logo</h2>
+    <p style="font-size:15px; line-height:1.6; color:oklch(30% 0 0); margin:0 0 28px; max-width:640px; font-weight:500;">
+      Même mark que la version de référence — l'anneau de progression — mais assumé en noir plein contour, plus impact visuel.
+    </p>
+
+    <div style="display:flex; justify-content:center; margin-bottom:16px;">
+      <div style="background:oklch(97% 0.02 120); border:3px solid oklch(15% 0 0); box-shadow:6px 6px 0 oklch(15% 0 0); padding:32px 44px; display:flex; flex-direction:column; align-items:center; gap:16px; max-width:280px;">
+        <svg width="70" height="70" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(15% 0 0)" stroke-width="9"/>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(72% 0.19 25)" stroke-width="9" stroke-linecap="round" stroke-dasharray="113 151" transform="rotate(-90 32 32)"/>
+        </svg>
+        <div style="font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(15% 0 0);">Anneau de progression</div>
+        <div style="font-size:12px; color:oklch(35% 0 0); text-align:center; font-weight:500;">Contour noir plein, arc corail — plus de contraste, plus de caractère.</div>
+      </div>
+    </div>
+
+    <div style="font-family:'Archivo Black',sans-serif; font-size:13px; color:oklch(15% 0 0); margin:36px 0 12px;">Lockup</div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+      <div style="background:oklch(15% 0 0); border:3px solid oklch(15% 0 0); padding:36px; display:flex; align-items:center; justify-content:center; gap:14px;">
+        <svg width="38" height="38" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(97% 0.02 120)" stroke-width="9"/>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(85% 0.19 130)" stroke-width="9" stroke-linecap="round" stroke-dasharray="113 151" transform="rotate(-90 32 32)"/>
+        </svg>
+        <span style="font-family:'Archivo Black',sans-serif; font-size:30px; color:oklch(97% 0.02 120);">ecoda</span>
+      </div>
+      <div style="background:oklch(85% 0.19 130); border:3px solid oklch(15% 0 0); padding:36px; display:flex; align-items:center; justify-content:center; gap:14px;">
+        <svg width="38" height="38" viewBox="0 0 64 64">
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(15% 0 0)" stroke-width="9"/>
+          <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(72% 0.19 25)" stroke-width="9" stroke-linecap="round" stroke-dasharray="113 151" transform="rotate(-90 32 32)"/>
+        </svg>
+        <span style="font-family:'Archivo Black',sans-serif; font-size:30px; color:oklch(15% 0 0);">ecoda</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLORS -->
+  <section id="colors" style="margin-bottom:88px;">
+    <h2 style="font-family:'Archivo Black',sans-serif; font-size:16px; text-transform:uppercase; letter-spacing:0.06em; color:oklch(15% 0 0); margin:0 0 24px;">02 — Couleurs</h2>
+
+    <div style="font-family:'Archivo Black',sans-serif; font-size:12px; color:oklch(30% 0 0); margin-bottom:12px;">Punch</div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:32px;">
+      <div>
+        <div style="height:96px; background:oklch(85% 0.19 130); border:3px solid oklch(15% 0 0);"></div>
+        <div style="margin-top:8px; font-size:13px; font-weight:700; color:oklch(15% 0 0);">Lime Punch — <code>#c3f13a</code></div>
+        <div style="font-size:12px; color:oklch(40% 0 0);">Fonds de célébration, hover fun</div>
+      </div>
+      <div>
+        <div style="height:96px; background:oklch(72% 0.19 25); border:3px solid oklch(15% 0 0);"></div>
+        <div style="margin-top:8px; font-size:13px; font-weight:700; color:oklch(15% 0 0);">Coral Pop — <code>#f0603f</code></div>
+        <div style="font-size:12px; color:oklch(40% 0 0);">Accents, arc du logo, CTA secondaire</div>
+      </div>
+      <div>
+        <div style="height:96px; background:oklch(80% 0.16 75); border:3px solid oklch(15% 0 0);"></div>
+        <div style="margin-top:8px; font-size:13px; font-weight:700; color:oklch(15% 0 0);">Badge Amber — <code>#f0b23e</code></div>
+        <div style="font-size:12px; color:oklch(40% 0 0);">Points, badges</div>
+      </div>
+    </div>
+
+    <div style="font-family:'Archivo Black',sans-serif; font-size:12px; color:oklch(30% 0 0); margin-bottom:12px;">Base</div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px;">
+      <div>
+        <div style="height:72px; background:oklch(15% 0 0);"></div>
+        <div style="margin-top:8px; font-size:12px; font-weight:600; color:oklch(30% 0 0);">Ink — <code>#171717</code></div>
+      </div>
+      <div>
+        <div style="height:72px; background:oklch(96% 0.025 120); border:3px solid oklch(15% 0 0);"></div>
+        <div style="margin-top:8px; font-size:12px; font-weight:600; color:oklch(30% 0 0);">Cream — <code>#f2f3e2</code></div>
+      </div>
+      <div>
+        <div style="height:72px; background:oklch(97% 0.02 120); border:1px solid oklch(88% 0.02 120);"></div>
+        <div style="margin-top:8px; font-size:12px; font-weight:600; color:oklch(30% 0 0);">Surface — <code>#f6f6e9</code></div>
+      </div>
+    </div>
+    <p style="font-size:13px; line-height:1.6; color:oklch(35% 0 0); margin-top:20px; max-width:640px; font-weight:500;">
+      Toujours des aplats francs, jamais de dégradé. Le noir encre + un bord de 3px structurent chaque bloc — c'est la signature "fun" de cette variante.
+    </p>
+  </section>
+
+  <!-- TYPOGRAPHY -->
+  <section id="typo" style="margin-bottom:88px;">
+    <h2 style="font-family:'Archivo Black',sans-serif; font-size:16px; text-transform:uppercase; letter-spacing:0.06em; color:oklch(15% 0 0); margin:0 0 24px;">03 — Typographie</h2>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:40px;">
+      <div>
+        <div style="font-family:'Archivo Black',sans-serif; font-size:44px; color:oklch(15% 0 0); margin-bottom:8px;">Archivo Black</div>
+        <div style="font-size:13px; color:oklch(40% 0 0); margin-bottom:16px; font-weight:600;">Titres, chiffres, CTA — un seul poids, assumé partout</div>
+        <div style="font-family:'Archivo Black',sans-serif; font-size:15px; color:oklch(20% 0 0);">12 KG DE CO₂ ÉCONOMISÉS</div>
+      </div>
+      <div>
+        <div style="font-family:'Work Sans',sans-serif; font-weight:700; font-size:44px; color:oklch(15% 0 0); margin-bottom:8px;">Work Sans</div>
+        <div style="font-size:13px; color:oklch(40% 0 0); margin-bottom:16px; font-weight:600;">Texte courant — 500/600/700, jamais en dessous</div>
+        <div style="font-family:'Work Sans',sans-serif; font-weight:600; font-size:15px; color:oklch(25% 0 0);">Composer un repas 100% végétarien</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICE & TONE -->
+  <section id="tone" style="margin-bottom:88px;">
+    <h2 style="font-family:'Archivo Black',sans-serif; font-size:16px; text-transform:uppercase; letter-spacing:0.06em; color:oklch(15% 0 0); margin:0 0 24px;">04 — Ton éditorial</h2>
+    <p style="font-size:15px; line-height:1.6; color:oklch(30% 0 0); margin:0 0 24px; max-width:640px; font-weight:500;">
+      Plus direct, plus complice. On tape dans la main, jamais du doigt. Un défi loupé devient une private joke, pas un rapport d'échec.
+    </p>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+      <div style="padding:22px 24px; background:oklch(85% 0.19 130); border:3px solid oklch(15% 0 0); transform:rotate(-1deg);">
+        <div style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(15% 0 0); margin-bottom:8px;">✓ À DIRE</div>
+        <div style="font-size:14px; color:oklch(15% 0 0); line-height:1.5; font-weight:600;">« Ce défi t'attend demain, on retente ? »</div>
+      </div>
+      <div style="padding:22px 24px; background:oklch(97% 0.02 120); border:3px solid oklch(15% 0 0); transform:rotate(1deg);">
+        <div style="font-family:'Archivo Black',sans-serif; font-size:11px; color:oklch(35% 0 0); margin-bottom:8px;">✕ À ÉVITER</div>
+        <div style="font-size:14px; color:oklch(30% 0 0); line-height:1.5; font-weight:600;">« Défi échoué. »</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LANDING PAGE EXAMPLE -->
+  <section id="landing" style="margin-bottom:88px;">
+    <h2 style="font-family:'Archivo Black',sans-serif; font-size:16px; text-transform:uppercase; letter-spacing:0.06em; color:oklch(15% 0 0); margin:0 0 24px;">05 — Exemple : landing page</h2>
+
+    <div style="border:3px solid oklch(15% 0 0); box-shadow:10px 10px 0 oklch(72% 0.19 25); overflow:hidden;">
+      <div style="display:flex; align-items:center; justify-content:space-between; padding:20px 32px; background:oklch(97% 0.02 120); border-bottom:3px solid oklch(15% 0 0);">
+        <div style="display:flex; align-items:center; gap:10px;">
+          <svg width="24" height="24" viewBox="0 0 64 64">
+            <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(15% 0 0)" stroke-width="9"/>
+            <circle cx="32" cy="32" r="24" fill="none" stroke="oklch(72% 0.19 25)" stroke-width="9" stroke-linecap="round" stroke-dasharray="113 151" transform="rotate(-90 32 32)"/>
+          </svg>
+          <span style="font-family:'Archivo Black',sans-serif; font-size:19px; color:oklch(15% 0 0);">ecoda</span>
+        </div>
+        <div style="padding:11px 22px; background:oklch(15% 0 0); color:oklch(97% 0.02 120); font-family:'Archivo Black',sans-serif; font-size:12px;">CRÉER UN COMPTE</div>
+      </div>
+
+      <div style="padding:72px 40px 60px; background:oklch(85% 0.19 130); text-align:center;">
+        <div style="font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.1em; color:oklch(15% 0 0); margin-bottom:16px;">100% high-five · 0% culpabilité</div>
+        <h3 style="font-family:'Archivo Black',sans-serif; font-size:38px; line-height:1.15; color:oklch(15% 0 0); margin:0 0 18px; max-width:560px; margin-left:auto; margin-right:auto;">Réduis ton empreinte, un petit défi à la fois.</h3>
+        <p style="font-size:15px; color:oklch(20% 0 0); max-width:440px; margin:0 auto 28px; line-height:1.6; font-weight:600;">Choisis un objectif, relève des défis quotidiens, regarde ton impact grandir.</p>
+        <div style="display:inline-block; padding:15px 30px; background:oklch(15% 0 0); color:oklch(97% 0.02 120); font-family:'Archivo Black',sans-serif; font-size:14px; border:3px solid oklch(15% 0 0); box-shadow:5px 5px 0 oklch(72% 0.19 25);">COMMENCER GRATUITEMENT</div>
+      </div>
+
+      <div style="display:grid; grid-template-columns:repeat(3,1fr); background:oklch(97% 0.02 120);">
+        <div style="padding:32px 28px; border-right:3px solid oklch(15% 0 0);">
+          <div style="font-family:'Archivo Black',sans-serif; font-size:22px; color:oklch(72% 0.19 25); margin-bottom:10px;">01</div>
+          <div style="font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(15% 0 0); margin-bottom:6px;">JE CHOISIS MON OBJECTIF</div>
+          <div style="font-size:13px; color:oklch(35% 0 0); line-height:1.5; font-weight:500;">Empreinte carbone, alimentation, déchets.</div>
+        </div>
+        <div style="padding:32px 28px; border-right:3px solid oklch(15% 0 0);">
+          <div style="font-family:'Archivo Black',sans-serif; font-size:22px; color:oklch(72% 0.19 25); margin-bottom:10px;">02</div>
+          <div style="font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(15% 0 0); margin-bottom:6px;">JE RELÈVE DES DÉFIS</div>
+          <div style="font-size:13px; color:oklch(35% 0 0); line-height:1.5; font-weight:500;">Petits, concrets, jamais culpabilisants.</div>
+        </div>
+        <div style="padding:32px 28px;">
+          <div style="font-family:'Archivo Black',sans-serif; font-size:22px; color:oklch(72% 0.19 25); margin-bottom:10px;">03</div>
+          <div style="font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(15% 0 0); margin-bottom:6px;">JE VOIS MON IMPACT</div>
+          <div style="font-size:13px; color:oklch(35% 0 0); line-height:1.5; font-weight:500;">Points, badges, équivalents concrets.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPONENTS -->
+  <section id="components" style="margin-bottom:88px;">
+    <h2 style="font-family:'Archivo Black',sans-serif; font-size:16px; text-transform:uppercase; letter-spacing:0.06em; color:oklch(15% 0 0); margin:0 0 24px;">06 — Composants</h2>
+
+    <div style="font-family:'Archivo Black',sans-serif; font-size:12px; color:oklch(30% 0 0); margin-bottom:12px;">Boutons</div>
+    <div style="display:flex; gap:16px; align-items:center; flex-wrap:wrap; margin-bottom:32px;">
+      <div style="padding:13px 24px; background:oklch(15% 0 0); color:oklch(97% 0.02 120); font-family:'Archivo Black',sans-serif; font-size:13px; border:3px solid oklch(15% 0 0); box-shadow:4px 4px 0 oklch(72% 0.19 25);">VALIDER LE DÉFI</div>
+      <div style="padding:13px 24px; background:oklch(97% 0.02 120); color:oklch(15% 0 0); font-family:'Archivo Black',sans-serif; font-size:13px; border:3px solid oklch(15% 0 0);">EN SAVOIR PLUS</div>
+      <div style="padding:13px 24px; background:oklch(90% 0.01 120); color:oklch(55% 0 0); font-family:'Archivo Black',sans-serif; font-size:13px; border:3px solid oklch(75% 0.01 120);">INDISPONIBLE</div>
+    </div>
+
+    <div style="font-family:'Archivo Black',sans-serif; font-size:12px; color:oklch(30% 0 0); margin-bottom:12px;">Cartes de défi</div>
+    <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-bottom:32px;">
+      <div style="background:oklch(97% 0.02 120); border:3px solid oklch(15% 0 0); padding:20px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
+          <span style="font-size:11px; font-weight:800; text-transform:uppercase; color:oklch(15% 0 0); background:oklch(80% 0.16 75); padding:4px 10px; border:2px solid oklch(15% 0 0);">Facile</span>
+          <span style="font-family:'Archivo Black',sans-serif; font-size:13px; color:oklch(15% 0 0);">+10</span>
+        </div>
+        <div style="font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(15% 0 0); line-height:1.4;">COMPOSER UN REPAS VÉGÉ</div>
+      </div>
+      <div style="background:oklch(85% 0.19 130); border:3px solid oklch(15% 0 0); padding:20px;">
+        <div style="font-size:11px; font-weight:800; color:oklch(15% 0 0); margin-bottom:12px;">✓ VALIDÉ AUJOURD'HUI</div>
+        <div style="font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(15% 0 0); line-height:1.4;">TRIER LES DÉCHETS</div>
+      </div>
+      <div style="background:oklch(97% 0.02 120); border:3px solid oklch(15% 0 0); padding:20px; transform:rotate(-1deg);">
+        <div style="font-size:11px; font-weight:800; color:oklch(45% 0 0); margin-bottom:12px;">À RETENTER DEMAIN</div>
+        <div style="font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(15% 0 0); line-height:1.4;">JOURNÉE SANS VOITURE</div>
+      </div>
+    </div>
+
+    <div style="font-family:'Archivo Black',sans-serif; font-size:12px; color:oklch(30% 0 0); margin-bottom:12px;">Progression &amp; badges</div>
+    <div style="display:grid; grid-template-columns:2fr 1fr; gap:16px;">
+      <div style="background:oklch(97% 0.02 120); border:3px solid oklch(15% 0 0); padding:22px;">
+        <div style="display:flex; justify-content:space-between; margin-bottom:10px;">
+          <span style="font-size:13px; font-weight:700; color:oklch(15% 0 0);">MANGER PLUS DURABLE</span>
+          <span style="font-family:'Archivo Black',sans-serif; font-size:13px; color:oklch(72% 0.19 25);">64%</span>
+        </div>
+        <div style="height:14px; background:oklch(90% 0.01 120); border:2px solid oklch(15% 0 0); overflow:hidden;">
+          <div style="width:64%; height:100%; background:oklch(72% 0.19 25);"></div>
+        </div>
+      </div>
+      <div style="background:oklch(80% 0.16 75); border:3px solid oklch(15% 0 0); padding:22px; display:flex; align-items:center; gap:14px;">
+        <div style="width:40px; height:40px; border-radius:99px; background:oklch(15% 0 0); display:flex; align-items:center; justify-content:center; font-family:'Archivo Black',sans-serif; font-size:14px; color:oklch(97% 0.02 120);">7</div>
+        <div style="font-size:12px; color:oklch(15% 0 0); line-height:1.4; font-weight:700;">JOURS DE SUITE<br/>STREAK ACTIF</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- USAGE RULES -->
+  <section id="usage">
+    <h2 style="font-family:'Archivo Black',sans-serif; font-size:16px; text-transform:uppercase; letter-spacing:0.06em; color:oklch(15% 0 0); margin:0 0 24px;">07 — Règles d'usage rapides</h2>
+    <ul style="margin:0; padding-left:20px; font-size:14px; line-height:2; color:oklch(25% 0 0); font-weight:500;">
+      <li>Bords noirs de 3px + ombre portée franche (jamais floue) sur les blocs clés.</li>
+      <li>Aplats uniquement : pas de dégradés, pas d'opacité en dessous de 100% sur les fonds.</li>
+      <li>Une légère rotation (±1–2°) ponctuelle pour l'énergie — jamais sur du texte long à lire.</li>
+      <li>Contrastes AA minimum (RGAA) — vérifier noir/lime et noir/corail avant validation.</li>
+      <li>Jamais de rouge ni d'icône punitive pour un défi manqué, même dans cette version fun.</li>
+    </ul>
+  </section>
+
+  </main>
+</div>
+
+</x-dc>
+</body>
+</html>
